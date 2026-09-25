@@ -1,0 +1,9 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+pillow
+scipy
+tqdm
+lpips==0.1.4
+clean-fid==0.1.35
+pytorch-fid==0.3.0

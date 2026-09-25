@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pdf
+*.npz
+*.npy
+*.pth
+*.pt
+ckpt/
+samples/
+data/
+checkpoints/
+metrics*.csv
+.ipynb_checkpoints/
