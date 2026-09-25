@@ -10,7 +10,6 @@ calibrate.py        TFMQ post-training quantization of ADM (the deployed baselin
 select_sites.py     Sec. 5.1  bit allocation guided by clean predictions (Eq. 10-11, K at the knee)
 train_adapter.py    Sec. 5.2  low-rank correction on the deployed grid + activation affine (Eq. 12-13)
 sample.py           SGMS sampling with FP / TFMQ / TFMQ + Ours (repair only in the score branch)
-evaluate.py         cFID, sFID, precision, recall against a minority reference set
 guided_diffusion/   ADM UNet and diffusion (openai/guided-diffusion) with the SGMS sampler
 qdiff/              fake quantization (Q-Diffusion / TFMQ-DM): quantizers, AdaRound, block reconstruction
 scripts/run_celeba.sh   end-to-end pipeline for one bit configuration
